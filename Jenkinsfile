@@ -10,7 +10,9 @@ pipeline {
 
     options {
         disableConcurrentBuilds()
-        buildDiscarder(logRotator(numToKeepStr:'5'))
+        lock(resource: 'register-pipeline')
+        buildDiscarder(logRotator(numToKeepStr: '5'))
+        skipStagesAfterUnstable()
     }
 
     tools {

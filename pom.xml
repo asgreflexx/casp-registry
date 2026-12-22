@@ -5,20 +5,20 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.1.0</version>
+        <version>4.2.0</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>casp-web-app</groupId>
     <artifactId>registry</artifactId>
-    <version>0.0.14-SNAPSHOT</version>
+    <version>0.0.17-SNAPSHOT</version>
     <name>registry</name>
     <description>Demo project for Spring Boot</description>
 
     <properties>
         <java.version>21</java.version>
-        <spring-cloud.version>2025.1.2</spring-cloud.version>
-        <spring-boot-admin.version>4.1.2</spring-boot-admin.version>
-        <git-commit-id-maven-plugin.version>10.0.0</git-commit-id-maven-plugin.version>
+        <spring-cloud.version>2026.0.0</spring-cloud.version>
+        <spring-boot-admin.version>4.1.5</spring-boot-admin.version>
+        <git-commit-id-maven-plugin.version>10.0.1</git-commit-id-maven-plugin.version>
     </properties>
 
     <dependencyManagement>
